@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+eyesey_app/.venv/
+eyesey_app/.venv311/
+eyesey_app/.venv-py314/

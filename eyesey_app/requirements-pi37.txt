@@ -1,0 +1,6 @@
+pygame==1.9.6
+# Built from source on Stretch because available armv7 wheels require newer glibc.
+numpy==1.19.5
+sounddevice==0.5.5
+mido==1.3.3
+python-rtmidi==1.4.9
